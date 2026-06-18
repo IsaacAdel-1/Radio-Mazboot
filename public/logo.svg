@@ -1,0 +1,49 @@
+<svg width="240" height="240" viewBox="0 0 240 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="ringGrad" x1="0" y1="0" x2="240" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#7B2FF7"/>
+      <stop offset="0.45" stop-color="#F73DA1"/>
+      <stop offset="1" stop-color="#FFD24C"/>
+    </linearGradient>
+    <radialGradient id="discGrad" cx="0.38" cy="0.32" r="0.8">
+      <stop offset="0" stop-color="#FF4B4B"/>
+      <stop offset="0.7" stop-color="#E51E1E"/>
+      <stop offset="1" stop-color="#B81212"/>
+    </radialGradient>
+  </defs>
+
+  <!-- outer gradient ring -->
+  <circle cx="120" cy="120" r="116" fill="url(#ringGrad)"/>
+  <!-- white ring -->
+  <circle cx="120" cy="120" r="104" fill="#ffffff"/>
+  <!-- red vinyl disc -->
+  <circle cx="120" cy="120" r="92" fill="url(#discGrad)"/>
+
+  <!-- vinyl grooves -->
+  <g stroke="#ffffff" stroke-opacity="0.10" fill="none">
+    <circle cx="120" cy="120" r="80"/>
+    <circle cx="120" cy="120" r="70"/>
+    <circle cx="120" cy="120" r="60"/>
+    <circle cx="120" cy="120" r="50"/>
+  </g>
+
+  <!-- stylized white "mic / person" mark -->
+  <g fill="#ffffff">
+    <!-- head -->
+    <circle cx="120" cy="92" r="17"/>
+    <!-- body / disc swirl -->
+    <path d="M120 109
+             C 96 109, 80 127, 80 150
+             C 80 168, 94 182, 112 182
+             L 112 162
+             C 104 162, 100 156, 100 150
+             C 100 138, 108 130, 120 130
+             C 132 130, 140 138, 140 150
+             L 160 150
+             C 160 127, 144 109, 120 109 Z"/>
+  </g>
+
+  <!-- center hole -->
+  <circle cx="120" cy="120" r="9" fill="#B81212"/>
+  <circle cx="120" cy="120" r="4" fill="#ffffff"/>
+</svg>
